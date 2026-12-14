@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form method="get" name="formulario" id="formulario">
+        <label for="nombre">Nombre</label>
+        <input type="text" name="nombre" id="nombre">
+        <br><br>
+        <div id="cajaBotones">
+            <label for="h">Hombre</label>
+            <input type="radio" name="sexo" id="h" value="hombre">
+            <label for="m">Mujer</label>
+            <input type="radio" name="sexo" id="m" value="mujer">
+        </div>
+        <br><br>
+        <button name="saludar">Saludar</button>
+        <br><br>
+        <label for="">Indica otra opcion de sexo: </label>
+        <input type="text" name="" id="nuevoSexo">
+        <br><br>
+        <button id="BaddSexo">Añadir</button>
+        <br><br>
+        <label for="">Selecciona tus aficiones (Por lo menos una)</label>
+        <br><br>
+        <input type="checkbox" name="aficion" id="Ccine" value="cine"> CINE
+        <input type="checkbox" name="aficion" id="Cteatro" value="teatro"> TEATRO
+        <input type="checkbox" name="aficion" id="Cdeportes" value="deportes"> DESPORTES
+        <br><br>
+        <button id="bEnviar">Enviar</button>
+
+    </form>
+</body>
+
+<script src="codigo.js"></script>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validacion Formulario</title>
+</head>
+
+<body>
+    <h1>Registro de empleados</h1>
+
+    <div id="errores"></div>
+
+    <form id="formEmpleados" name="formEmpleados" method="get">
+
+        <label for="dni">DNI:</label>
+        <input type="text" name="dni" id="dni" placeholder="Ej.: 12345678A" pattern="[0-9]{8}[A-Za-z]"
+            title="Introduce 8 números y una letra" maxlength="9">
+        <br><br>
+
+        <label for="nombre">Nombre:</label>
+        <input type="text" name="nombre" id="nombre">
+        <br><br>
+
+        <label for="apellidos">Apellidos:</label>
+        <input type="text" name="apellidos" id="apellidos">
+        <br><br>
+
+        <label for="edad">Edad:</label>
+        <input type="number" name="edad" id="edad">
+        <br><br>
+
+        <label for="fechaNacimiento">Fecha de nacimiento:</label>
+        <input type="date" name="fechaNacimiento" id="fechaNacimiento">
+        <br><br>
+
+        <p>Tipo de empleado:</p>
+
+        <input type="radio" name="tipoEmpleado" id="directivo" value="directivo">
+        <label for="directivo">Directivo</label>
+
+        <input type="radio" name="tipoEmpleado" id="encargado" value="encargado">
+        <label for="encargado">Encargado</label>
+
+        <input type="radio" name="tipoEmpleado" id="operario" value="operario">
+        <label for="operario">Operario</label>
+
+        <br><br>
+
+        <p>Departamento/s al que pertenece:</p>
+
+        <input type="checkbox" name="departamento" id="administracion" value="administracion">
+        <label for="administracion">Administración</label>
+
+        <input type="checkbox" name="departamento" id="recursosHumanos" value="recursosHumanos">
+        <label for="recursosHumanos">Recursos Humanos</label>
+
+        <input type="checkbox" name="departamento" id="informatica" value="informatica">
+        <label for="informatica">Informática</label>
+
+        <input type="checkbox" name="departamento" id="ventas" value="ventas">
+        <label for="ventas">Ventas</label>
+
+        <input type="checkbox" name="departamento" id="produccion" value="produccion">
+        <label for="produccion">Producción</label>
+
+        <br><br>
+
+        <button type="submit" id="bEnviar">Enviar</button>
+        <button type="reset">Limpiar</button>
+
+    </form>
+
+    <h2>Empleados registrados</h2>
+
+    <table border="1">
+        <thead>
+            <tr>
+                <th>DNI</th>
+                <th>Nombre</th>
+                <th>Apellidos</th>
+                <th>Edad</th>
+                <th>Fecha de nacimiento</th>
+                <th>Tipo de empleado</th>
+                <th>Departamento</th>
+            </tr>
+        </thead>
+        <tbody id="empleados">
+        </tbody>
+    </table>
+
+    <script src="codigo.js"></script>
+</body>
+
+</html>

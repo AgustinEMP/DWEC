@@ -149,7 +149,7 @@ class Baraja {
  
     cortar() {
         const n = this.cartas.length;
-        const posicion = 1 + Math.floor(Math.random() * (n - 1)); // entre 1 y n-1
+        const posicion = 1 + Math.floor(Math.random() * (n - 1));
         const primerBloque = this.cartas.slice(0, posicion);
         const segundoBloque = this.cartas.slice(posicion);
         this.cartas = segundoBloque.concat(primerBloque);

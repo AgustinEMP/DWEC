@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Checkbox dinámicos</title>
+</head>
+<body>
+
+    <h2>Mis lenguajes favoritos</h2>
+
+    <div id="lenguajes"></div>
+
+    <br>
+
+    <button id="mostrar">Mostrar seleccionados</button>
+
+    <button id="todos">Seleccionar / Desmarcar todos</button>
+
+    <p id="resultado"></p>
+
+    <script>
+
+        const lenguajes = [
+            "JavaScript",
+            "Python",
+            "Java",
+            "C#",
+            "PHP",
+            "C++"
+        ];
+
+        let contenedor = document.getElementById("lenguajes");
+
+        // CREAR LOS CHECKBOX
+
+        for (let lenguaje of lenguajes) {
+
+            contenedor.innerHTML += `
+                <input type="checkbox" name="lenguajes" value="${lenguaje}">
+                <label>${lenguaje}</label>
+                <br>
+            `;
+
+        }
+
+        // MOSTRAR LOS SELECCIONADOS
+
+        function mostrarSeleccionados() {
+
+            let todos = document.getElementsByName("lenguajes");
+
+            let seleccionados = [];
+
+            for (let lenguaje of todos) {
+
+                if (lenguaje.checked) {
+                    seleccionados.push(lenguaje.value);
+                }
+
+            }
+
+            if (seleccionados.length === 0) {
+
+                document.getElementById("resultado").textContent =
+                    "No has seleccionado ningún lenguaje";
+
+            } else {
+
+                document.getElementById("resultado").textContent =
+                    "Lenguajes seleccionados: " + seleccionados.join(" ");
+
+            }
+
+        }
+
+        // SELECCIONAR / DESMARCAR TODOS
+
+        function seleccionarTodos() {
+
+            let todos = document.getElementsByName("lenguajes");
+
+            for (let lenguaje of todos) {
+
+                lenguaje.checked = !lenguaje.checked;
+
+            }
+
+        }
+
+        // EVENTOS DE LOS BOTONES
+
+        document.getElementById("mostrar").addEventListener("click", mostrarSeleccionados);
+
+        document.getElementById("todos").addEventListener("click", seleccionarTodos);
+
+    </script>
+
+</body>
+</html>

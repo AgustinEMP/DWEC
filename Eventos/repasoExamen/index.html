@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de inscripción</title>
+</head>
+<body>
+    <h1>FORMULARIO DE INSCRIPCION</h1>
+    <form id="registro" action="" method="post">
+        <label for="nombre">Nombre: </label>
+        <input type="text" name="nombre" id="nombre">
+        <br><br>
+        <label for="apellidos">Apellidos: </label>
+        <input type="text" name="apellidos" id="apellidos">
+        <br><br>
+        <label for="email">Email: </label>
+        <input type="email" name="email" id="email">
+        <br><br>
+        <label for="edad">Edad: </label>
+        <input type="number" name="edad" id="edad">
+        <br><br>
+
+        <p>Nivel:</p>
+        <input type="radio" name="nivel" id="principiante" value="Principiante">
+        <label for="principiante">Principiante</label>
+
+        <input type="radio" name="nivel" id="intermedio" value="Intermedio">
+        <label for="intermedio">Intermedio</label>
+
+        <input type="radio" name="nivel" id="avanzado" value="Avanzado">
+        <label for="avanzado">Avanzado</label>
+        <br><br>
+
+        <p>Tecnologías conocidas:</p>
+        <input type="checkbox" name="tec" id="html" value="HTML">
+        <label for="html">HTML</label>
+        <input type="checkbox" name="tec" id="css" value="CSS">
+        <label for="css">CSS</label>
+        <input type="checkbox" name="tec" id="js" value="JavaScript">
+        <label for="js">JavaScript</label>
+        <input type="checkbox" name="tec" id="python" value="Python">
+        <label for="python">Python</label>
+        <input type="checkbox" name="tec" id="php" value="PHP">
+        <label for="php">PHP</label>
+        <br><br>
+
+        <label for="modalidad">Modalidad:</label>
+        <select name="modalidad" id="modalidad">
+            <option value="Presencial">Presencial</option>
+            <option value="Online">Online</option>
+            <option value="Híbrida">Híbrida</option>
+        </select>
+        <br><br>
+
+        <label for="cursos">Cursos complementarios: </label><br>
+        <select name="cursos" id="cursos" multiple size="5">
+            <option value="js">JavaScript</option>
+            <option value="ts">TypeScript</option>
+            <option value="node">Node.js</option>
+            <option value="react">React</option>
+            <option value="git">Git</option>
+        </select>
+        <br><br>
+
+        <label for="descripcion">Presentación:</label><br>
+        <textarea name="descripcion" id="descripcion" rows="4" cols="40"></textarea>
+        <br><br>
+
+        <button type="submit" id="enviar">Inscribirme</button>
+    </form>
+
+    <div id="errores"></div>
+    <div id="mostrar"></div>
+
+    <h2>Estudiantes inscritos</h2>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Nombre</th>
+                <th>Apellidos</th>
+                <th>Email</th>
+                <th>Edad</th>
+                <th>Nivel</th>
+                <th>Tecnologías</th>
+                <th>Modalidad</th>
+                <th>Cursos</th>
+                <th>Presentación</th>
+            </tr>
+        </thead>
+        <tbody id="estudiantes">
+        </tbody>
+    </table>
+
+    <script src="codigo.js"></script>
+</body>
+</html>
