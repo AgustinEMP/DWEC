@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscador de personas</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 40px 16px;
+            font-family: "Segoe UI", Arial, sans-serif;
+            color: #1c2b3a;
+            background-color: #eef3fb;
+        }
+
+        h1 {
+            max-width: 500px;
+            margin: 0 auto;
+            padding: 16px 24px;
+            font-size: 24px;
+            color: #ffffff;
+            background-color: #14468c;
+            border-radius: 8px 8px 0 0;
+        }
+
+        form {
+            max-width: 500px;
+            margin: 0 auto;
+            padding: 24px;
+            background-color: #ffffff;
+            border: 1px solid #c9daf3;
+            border-top: none;
+            border-radius: 0 0 8px 8px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+
+        #busqueda,
+        #resultados {
+            width: 100%;
+            font-family: inherit;
+            font-size: 16px;
+            color: inherit;
+            background-color: #ffffff;
+            border: 1px solid #1a66cc;
+            border-radius: 4px;
+        }
+
+        #busqueda {
+            padding: 10px;
+        }
+
+        #busqueda:focus,
+        #resultados:focus {
+            outline: 3px solid #a9c9f5;
+        }
+
+        #resultados {
+            margin-top: 6px;
+            padding: 4px;
+        }
+
+        #resultados option {
+            padding: 6px 8px;
+            border-radius: 3px;
+            cursor: pointer;
+        }
+
+        #resultados option:hover {
+            background-color: #dce9fb;
+        }
+    </style>
+</head>
+<body>
+    <h1>Buscador de personas</h1>
+    <form id="formulario">
+        <label for="busqueda">DNI, nombre o apellidos:</label>
+        <input type="text" id="busqueda" autocomplete="off">
+        <select id="resultados" multiple size="8" style="display: none"></select>
+    </form>
+    <script src="codigo.js"></script>
+</body>
+</html>
